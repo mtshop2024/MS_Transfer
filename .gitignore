@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+.dotnet/
+.cli-home/
+.nuget-packages/
+dotnet-install.ps1
+Server/App_Data/
+Server/.server.pid
+Server/Cloudflare/node_modules/
+Server/Cloudflare/.wrangler/
+Server/Cloudflare/.dev.vars
+Server/Cloudflare/.npm-cache/

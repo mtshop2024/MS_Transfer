@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ms-transfer-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-22",
+  "workers_dev": true,
+  "vars": {
+    "MAX_FILE_SIZE_BYTES": "99614720",
+    "PAIRING_LIFETIME_SECONDS": "300",
+    "SENDER_TOKEN_LIFETIME_DAYS": "365"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ms-transfer-db",
+      "database_id": "eedc7bf5-3e75-40b7-a707-93c1abb727cc",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "ms-transfer-files"
+    }
+  ]
+}

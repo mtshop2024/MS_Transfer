@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{60DC8134-EBA5-43B8-BCC9-BB4BC16C2548}") = "MSReceiver", "MSReceiver\MSReceiver.csproj", "{1D998A1C-61CD-48A2-98A8-C9090EB0E613}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MSTransfer.Server", "Server\MSTransfer.Server.csproj", "{50D3F75D-F1EF-4EB8-8EA4-C7905FD81499}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D998A1C-61CD-48A2-98A8-C9090EB0E613}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D998A1C-61CD-48A2-98A8-C9090EB0E613}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D998A1C-61CD-48A2-98A8-C9090EB0E613}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D998A1C-61CD-48A2-98A8-C9090EB0E613}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50D3F75D-F1EF-4EB8-8EA4-C7905FD81499}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50D3F75D-F1EF-4EB8-8EA4-C7905FD81499}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50D3F75D-F1EF-4EB8-8EA4-C7905FD81499}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50D3F75D-F1EF-4EB8-8EA4-C7905FD81499}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
